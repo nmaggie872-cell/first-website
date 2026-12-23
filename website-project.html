@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script>(function(){try{document.documentElement.dataset.theme=localStorage.getItem('mj-portfolio-theme')==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}})();</script><style>html[data-theme="dark"]{background:#10121c;color-scheme:dark}</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | MJ Nyamdavaa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: white;
+            --card: rgba(255, 255, 255, 0.03);
+            --border: rgba(255, 255, 255, 0.08);
+            --accent: #6366f1; /* Modern Indigo */
+            --text-main: #000;
+            --text-dim: #555;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Ambient background glow */
+        .glow {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at 50% -20%, #1e1b4b 0%, transparent 40%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+        /* Header Section */
+        header { padding: 100px 0 60px; text-align: left; }
+        .badge {
+            display: inline-block;
+            padding: 6px 14px;
+            background: rgba(99, 102, 241, 0.1);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            border-radius: 100px;
+            color: var(--accent);
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+        h1 { font-size: clamp(2.5rem, 8vw, 4rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1.1; margin-bottom: 20px; }
+        .hero-sub { font-size: 1.25rem; color: var(--text-dim); max-width: 700px; }
+
+        /* Bento Grid System */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 20px;
+            padding-bottom: 100px;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 28px;
+            padding: 32px;
+            backdrop-filter: blur(12px);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover { border-color: var(--accent); transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+
+        /* Grid Assignments */
+        .col-4 { grid-column: span 4; }
+        .col-6 { grid-column: span 6; }
+        .col-8 { grid-column: span 8; }
+        .col-12 { grid-column: span 12; }
+
+        @media (max-width: 992px) { .col-4, .col-6, .col-8 { grid-column: span 12; } }
+
+        h2 { font-size: 1.4rem; margin-bottom: 12px; font-weight: 600; }
+        p { color: var(--text-dim); font-size: 0.95rem; }
+
+        /* Skills Pills */
+        .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+        .pill { background: rgba(255,255,255,0.05); border: 1px solid var(--border); padding: 5px 12px; border-radius: 100px; font-size: 0.75rem; color: var(--text-main); }
+
+        /* Links */
+        .btn { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 0.9rem; display: inline-block; margin-top: 20px; }
+        .btn:hover { color: #818cf8; }
+
+        .meta { font-size: 0.75rem; color: #52525b; margin-top: 10px; display: block; }
+
+        footer { padding: 60px 0; border-top: 1px solid var(--border); text-align: center; color: var(--text-dim); font-size: 0.85rem; }
+    </style>
+
+     <!-- Google tag (gtag.js) -->
+     
+     
+     
+<style>html[data-theme="dark"]{--bg:#10121c;--card:#191d2c;--border:#34394e;--accent:#a5a7ff;--text:#f3f4ff;--text-main:#f3f4ff;--text-dim:#b8bfd3;color-scheme:dark}html[data-theme="dark"] #gradient-canvas{opacity:.28}html[data-theme="dark"] .meta{color:#b8bfd3}#portfolio-theme-toggle{position:fixed;top:12px;right:12px;z-index:9999;border:1px solid #c7d2fe;border-radius:999px;background:#fff;color:#4338ca;padding:8px 12px;font:600 13px 'Plus Jakarta Sans',sans-serif;cursor:pointer;box-shadow:0 2px 12px #0001}html[data-theme="dark"] #portfolio-theme-toggle{background:#252749;color:#e0e7ff;border-color:#45477a}
+html[data-theme="dark"] .meta{color:#b8bfd3}</style></head><body><div class="glow"></div><div class="container"><header><a class="btn" href="index.html">← Back to portfolio</a><h1>Personal Portfolio</h1><p class="hero-sub">Responsive web development and deployment</p></header><main class="bento-grid"><div class="card col-12"><h2>Objective</h2><p>Present technical, design and professional experience in a single accessible portfolio.</p></div><div class="card col-12"><h2>Implementation</h2><p>HTML, CSS, responsive bento layout and GitHub Pages hosting with a custom domain.</p></div><div class="card col-12"><h2>Current status</h2><p>Content renewal and HTTPS verification are in progress.</p></div></main><footer>© 2026 MJ Nyamdavaa</footer></div><script>(function(){const key='mj-portfolio-theme',root=document.documentElement;const b=document.createElement('button');b.id='portfolio-theme-toggle';b.type='button';b.setAttribute('aria-label','Toggle dark mode');function apply(t){root.dataset.theme=t;b.textContent=t==='dark'?'☀ Light':'☾ Dark';b.setAttribute('aria-pressed',String(t==='dark'))}function sync(){try{apply(localStorage.getItem(key)==='dark'?'dark':'light')}catch(e){apply(root.dataset.theme||'light')}}b.onclick=function(){const t=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(key,t)}catch(e){}apply(t)};document.body.appendChild(b);sync();window.addEventListener('pageshow',sync);window.addEventListener('storage',e=>{if(e.key===key)sync()});})();</script></body></html>

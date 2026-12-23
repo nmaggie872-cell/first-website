@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script>(function(){try{document.documentElement.dataset.theme=localStorage.getItem('mj-portfolio-theme')==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}})();</script><style>html[data-theme="dark"]{background:#10121c;color-scheme:dark}</style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rafedesan Rhino Model | MJ Nyamdavaa</title>
@@ -178,7 +178,11 @@
         gtag('js', new Date());
         gtag('config', 'G-LZMTG4H1GP');
     </script>
-</head>
+<style>html[data-theme="dark"]{--bg:#10121c;--card:#191d2c;--border:#34394e;--accent:#a5a7ff;--text:#f3f4ff;--text-main:#f3f4ff;--text-dim:#b8bfd3;color-scheme:dark}html[data-theme="dark"] #gradient-canvas{opacity:.28}html[data-theme="dark"] .meta{color:#b8bfd3}#portfolio-theme-toggle{position:fixed;top:12px;right:12px;z-index:9999;border:1px solid #c7d2fe;border-radius:999px;background:#fff;color:#4338ca;padding:8px 12px;font:600 13px 'Plus Jakarta Sans',sans-serif;cursor:pointer;box-shadow:0 2px 12px #0001}html[data-theme="dark"] #portfolio-theme-toggle{background:#252749;color:#e0e7ff;border-color:#45477a}
+html[data-theme="dark"] .badge{background:#252b40;border:1px solid #45477a}
+html[data-theme="dark"] h1{color:#f3f4ff}
+html[data-theme="dark"] .hero-img{background:#191d2c}
+html[data-theme="dark"] .pill{background:#191d2c}</style></head>
 <body>
     <canvas id="gradient-canvas"></canvas>
     <div class="container">
@@ -282,5 +286,5 @@
         }
         animate();
     </script>
-</body>
+<script>(function(){const key='mj-portfolio-theme',root=document.documentElement;const b=document.createElement('button');b.id='portfolio-theme-toggle';b.type='button';b.setAttribute('aria-label','Toggle dark mode');function apply(t){root.dataset.theme=t;b.textContent=t==='dark'?'☀ Light':'☾ Dark';b.setAttribute('aria-pressed',String(t==='dark'))}function sync(){try{apply(localStorage.getItem(key)==='dark'?'dark':'light')}catch(e){apply(root.dataset.theme||'light')}}b.onclick=function(){const t=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(key,t)}catch(e){}apply(t)};document.body.appendChild(b);sync();window.addEventListener('pageshow',sync);window.addEventListener('storage',e=>{if(e.key===key)sync()});})();</script></body>
 </html>
