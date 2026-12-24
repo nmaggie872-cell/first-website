@@ -39,7 +39,7 @@
         .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
 
         /* Header Section */
-        header { padding: 100px 0 60px; text-align: left; }
+        header { padding: 88px 0 48px; text-align: left; }
         .badge {
             display: inline-block;
             padding: 6px 14px;
@@ -53,6 +53,14 @@
         }
         h1 { font-size: clamp(2.5rem, 8vw, 4rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1.1; margin-bottom: 20px; }
         .hero-sub { font-size: 1.25rem; color: var(--text-dim); max-width: 700px; }
+
+        .hero-role { font-size: clamp(1.15rem, 2.5vw, 1.5rem); font-weight: 600; margin-bottom: 12px; }
+        .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+        .hero-actions .btn { margin-top: 0; padding: 11px 18px; border: 1px solid var(--accent); border-radius: 12px; }
+        .hero-actions .btn:first-child { background: rgba(99, 102, 241, 0.1); }
+        .hero-actions .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+        #projects { scroll-margin-top: 64px; }
+        @media (max-width: 600px) { header { padding: 76px 0 36px; } .hero-sub { font-size: 1rem; } }
 
         /* Bento Grid System */
         .bento-grid {
@@ -118,7 +126,12 @@ html[data-theme="dark"] .meta{color:#b8bfd3}</style></head>
         <header>
             <div class="badge">Open to Full-Time Technology &amp; Implementation Opportunities</div>
             <h1>MJ NYAMDAVAA</h1>
-            <p class="hero-sub">Computer Information Systems graduate combining <b>Technology, Systems Thinking &amp; Customer Support</b> with an interdisciplinary background in <b>Design &amp; Operations</b>.</p>
+            <div class="hero-role">Technical Support · Systems &amp; Digital Solutions</div>
+            <p class="hero-sub">Computer Information Systems graduate with hands-on experience supporting computerized testing, building and testing AI-assisted web applications, and helping users navigate technology.</p>
+            <nav class="hero-actions" aria-label="Portfolio quick links">
+                <a href="#projects" class="btn">View Projects →</a>
+                <a href="resume/MJ_Nyamdavaa_Resume.pdf" class="btn" download>Download Resume ↓</a>
+            </nav>
         </header>
 
         <main class="bento-grid">
@@ -176,7 +189,7 @@ html[data-theme="dark"] .meta{color:#b8bfd3}</style></head>
                </div>
              </div>
 
-            <div class="card col-12"><h2 style="margin:0; opacity: 0.5; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em;">Selected Technical & Design Projects</h2></div>
+            <div class="card col-12" id="projects"><h2 style="margin:0; opacity: 0.5; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em;">Selected Technical & Design Projects</h2></div>
 
             <div class="card col-6">
                 <h2>FolioFlow</h2>
