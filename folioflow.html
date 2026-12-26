@@ -145,9 +145,44 @@
      
      
 <style>html[data-theme="dark"]{--bg:#10121c;--card:#191d2c;--border:#34394e;--accent:#a5a7ff;--text:#f3f4ff;--text-main:#f3f4ff;--text-dim:#b8bfd3;color-scheme:dark}html[data-theme="dark"] #gradient-canvas{opacity:.28}html[data-theme="dark"] .meta{color:#b8bfd3}#portfolio-theme-toggle{position:fixed;top:12px;right:12px;z-index:9999;border:1px solid #c7d2fe;border-radius:999px;background:#fff;color:#4338ca;padding:8px 12px;font:600 13px 'Plus Jakarta Sans',sans-serif;cursor:pointer;box-shadow:0 2px 12px #0001}html[data-theme="dark"] #portfolio-theme-toggle{background:#252749;color:#e0e7ff;border-color:#45477a}
-html[data-theme="dark"] .meta{color:#b8bfd3}</style></head><body><div class="glow"></div><div class="container"><header><a class="btn" href="index.html">← Back to portfolio</a><h1>FolioFlow</h1><p class="hero-sub">AI-assisted portfolio application</p>  <a class="btn"    href="https://folioflow-ai-portfolio-autopilot-for-mjnyamdavaa.ai.studio"    target="_blank"    rel="noopener noreferrer">    View Live Demo ↗ </a>  <a class="btn"    href="https://github.com/nmaggie872-cell/FolioFlow"    target="_blank"    rel="noopener noreferrer"    style="margin-left: 20px;">    View Source Code ↗ </a> </header> <section class="folioflow-gallery">
+html[data-theme="dark"] .meta{color:#b8bfd3}</style></head><body><div class="glow"></div><div class="container"><header><a class="btn" href="index.html">← Back to portfolio</a><h1>FolioFlow</h1><p class="hero-sub">AI-assisted portfolio management | Independent technical case study</p>  <a class="btn"    href="https://folioflow-ai-portfolio-autopilot-for-mjnyamdavaa.ai.studio"    target="_blank"    rel="noopener noreferrer">    View Live Demo ↗ </a>  <a class="btn"    href="https://github.com/nmaggie872-cell/FolioFlow"    target="_blank"    rel="noopener noreferrer"    style="margin-left: 20px;">    View Source Code ↗ </a> </header>
+<main class="bento-grid">
+  <section class="card col-8">
+    <h2>Project Overview</h2>
+    <p>FolioFlow explores how students, job seekers and early-career professionals can organize experiences and projects into structured portfolio content. The goal is to reduce repetitive content preparation while keeping human review central to the process.</p>
+  </section>
+  <section class="card col-4">
+    <h2>My Contribution</h2>
+    <p>I used AI-assisted development to build and deploy the application, evaluate its interface and workflows, test AI features, investigate failures and document the project. AI helped generate and revise code; I directed the work and evaluated the results.</p>
+  </section>
+  <section class="card col-12">
+    <h2>Technical Implementation</h2>
+    <p>The repository documents a React and TypeScript frontend, Vite development tooling, an Express.js backend and Google Gemini API integration. HTML and CSS support the interface, with Git and GitHub used for version control and source documentation.</p>
+    <div class="pills"><span class="pill">React</span><span class="pill">TypeScript</span><span class="pill">Vite</span><span class="pill">Express.js</span><span class="pill">Gemini API</span><span class="pill">HTML &amp; CSS</span><span class="pill">Git &amp; GitHub</span></div>
+  </section>
+  <section class="card col-6">
+    <h2>Development Process</h2>
+    <p><strong>01 · Define:</strong> Identify portfolio content organization and career preparation as the core problem.</p>
+    <p style="margin-top:12px"><strong>02 · Build:</strong> Use AI-assisted development to assemble the interface and AI workflows.</p>
+    <p style="margin-top:12px"><strong>03 · Deploy:</strong> Publish the application demo and document the source on GitHub.</p>
+    <p style="margin-top:12px"><strong>04 · Evaluate:</strong> Review usability, access and feature behavior; investigate failures and identify follow-up work.</p>
+  </section>
+  <section class="card col-6">
+    <h2>Testing &amp; Troubleshooting</h2>
+    <p>Functional checks covered public access, navigation, mobile layout, content presentation and AI feature behavior. Earlier testing identified unreliable Career Advisor and recruiter/event generation workflows. Investigation focused on Gemini model compatibility and requests that failed or stalled.</p>
+    <p style="margin-top:12px">The portfolio audit subsequently worked in user testing, but the other AI workflows still required follow-up. These checks were functional evaluations, not a formal security audit or comprehensive automated test suite.</p>
+  </section>
+  <section class="card col-12">
+    <h2>Feature Status</h2>
+    <p>Based on the last documented project evaluation; not a live uptime report.</p>
+    <p style="margin-top:12px"><strong>Previously verified:</strong> Public demo access without Google sign-in; AI portfolio audit.</p>
+    <p style="margin-top:12px"><strong>Needs further troubleshooting:</strong> Career Advisor and recruiter/event generation.</p>
+    <p style="margin-top:12px"><strong>Not independently verified end to end:</strong> Website synchronization, HTML export and remaining management workflows.</p>
+  </section>
+  <section class="col-12">
+    <section class="folioflow-gallery">
   <h2>Application Screenshots</h2>
-  <p>A closer look at FolioFlow's interface and AI-powered features.</p>
+  <p>Historical interface captures illustrating the intended workflows. Screenshots contain AI-generated sample content and are not verification of credentials, metrics or current feature reliability.</p>
 
   <div class="screenshot-grid">
 
@@ -155,29 +190,36 @@ html[data-theme="dark"] .meta{color:#b8bfd3}</style></head><body><div class="glo
       <a href="folioflow-screenshots/folioflow-dashboard.png" target="_blank" rel="noopener noreferrer">
         <img src="folioflow-screenshots/folioflow-dashboard.png" alt="FolioFlow dashboard" loading="lazy">
       </a>
-      <figcaption>Application Dashboard</figcaption>
+      <figcaption>Application Dashboard — recruiter-facing view</figcaption>
     </figure>
 
     <figure>
       <a href="folioflow-screenshots/folioflow-ai-assistant.png" target="_blank" rel="noopener noreferrer">
         <img src="folioflow-screenshots/folioflow-ai-assistant.png" alt="FolioFlow AI career assistant" loading="lazy">
       </a>
-      <figcaption>AI Career Assistant</figcaption>
+      <figcaption>AI Career Assistant — earlier response example</figcaption>
     </figure>
 
     <figure>
       <a href="folioflow-screenshots/folioflow-audit.png" target="_blank" rel="noopener noreferrer">
         <img src="folioflow-screenshots/folioflow-audit.png" alt="FolioFlow portfolio audit interface" loading="lazy">
       </a>
-      <figcaption>AI Portfolio Audit</figcaption>
+      <figcaption>AI Portfolio Audit — example generated feedback</figcaption>
     </figure>
 
     <figure>
       <a href="folioflow-screenshots/folioflow-management.png" target="_blank" rel="noopener noreferrer">
         <img src="folioflow-screenshots/folioflow-management.png" alt="FolioFlow management interface" loading="lazy">
       </a>
-      <figcaption>Portfolio Management</figcaption>
+      <figcaption>Portfolio Management — event-entry interface</figcaption>
     </figure>
 
   </div>
-</section><main class="bento-grid"><div class="card col-12"><h2>Objective</h2><p>Make portfolio creation more approachable through AI-assisted workflows.</p></div><div class="card col-12"><h2>Contribution</h2><p>AI-assisted development, deployment and functional evaluation.</p></div><div class="card col-12"><h2>Validation</h2><p>Reviewed public access, navigation, mobile layout, project content, AI features and contact links. These were functional checks, not a formal security audit.</p></div></main><footer>© 2026 MJ Nyamdavaa</footer></div><script>(function(){const key='mj-portfolio-theme',root=document.documentElement;const b=document.createElement('button');b.id='portfolio-theme-toggle';b.type='button';b.setAttribute('aria-label','Toggle dark mode');function apply(t){root.dataset.theme=t;b.textContent=t==='dark'?'☀ Light':'☾ Dark';b.setAttribute('aria-pressed',String(t==='dark'))}function sync(){try{apply(localStorage.getItem(key)==='dark'?'dark':'light')}catch(e){apply(root.dataset.theme||'light')}}b.onclick=function(){const t=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(key,t)}catch(e){}apply(t)};document.body.appendChild(b);sync();window.addEventListener('pageshow',sync);window.addEventListener('storage',e=>{if(e.key===key)sync()});})();</script></body></html>
+</section>
+  </section>
+  <section class="card col-12">
+    <h2>Results &amp; Lessons Learned</h2>
+    <p>The project produced a publicly shared application demo, a source repository and documented interface examples. It demonstrates practical exposure to AI-assisted development, deployment, functional evaluation and communicating technical limitations.</p>
+    <p style="margin-top:12px">Key lessons: AI-generated code and content require human validation; model compatibility and error handling affect reliability; an accessible demo does not establish that every workflow works. Next steps include improving error handling and repeating feature-level tests.</p>
+  </section>
+</main><footer>© 2026 MJ Nyamdavaa</footer></div><script>(function(){const key='mj-portfolio-theme',root=document.documentElement;const b=document.createElement('button');b.id='portfolio-theme-toggle';b.type='button';b.setAttribute('aria-label','Toggle dark mode');function apply(t){root.dataset.theme=t;b.textContent=t==='dark'?'☀ Light':'☾ Dark';b.setAttribute('aria-pressed',String(t==='dark'))}function sync(){try{apply(localStorage.getItem(key)==='dark'?'dark':'light')}catch(e){apply(root.dataset.theme||'light')}}b.onclick=function(){const t=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(key,t)}catch(e){}apply(t)};document.body.appendChild(b);sync();window.addEventListener('pageshow',sync);window.addEventListener('storage',e=>{if(e.key===key)sync()});})();</script></body></html>
